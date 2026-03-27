@@ -1,0 +1,7 @@
+{
+  "name": "Summit - ahm gym Performance Coordinator",
+  "description": "Voice-enabled AI assistant for ahm gym in Boulder, CO, helping with scheduling, recovery, and membership.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
